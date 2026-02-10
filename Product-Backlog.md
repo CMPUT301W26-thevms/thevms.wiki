@@ -5,6 +5,7 @@
 ## Halfway Checkpoint Deliverables
 | User Story ID | Description | Story Points | Risk Level |
 | :--- | :--- | :--- | :--- |
+|(to be discussed)|
 | [**US 01.01.01**](https://github.com/CMPUT301W26-thevms/thevms/issues/15) | User join waiting list |  |  |
 | [**US 01.01.02**](https://github.com/CMPUT301W26-thevms/thevms/issues/17) | User leaves waiting list |  |  |
 | [**US 01.01.03**](https://github.com/CMPUT301W26-thevms/thevms/issues/18) | User views list of events |  |  |
@@ -51,5 +52,5 @@
 | [**US 03.06.01**](https://github.com/CMPUT301W26-thevms/thevms/issues/59) | Admin browses uploaded images |  |  |
 | [**US 03.07.01**](https://github.com/CMPUT301W26-thevms/thevms/issues/60) | Admin removes organizers |  |  |
 | [**US 03.08.01**](https://github.com/CMPUT301W26-thevms/thevms/issues/61) | Admin reviews notification logs |  |  |
-(to be discussed)
+
 
