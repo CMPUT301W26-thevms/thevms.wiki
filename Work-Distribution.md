@@ -1,0 +1,25 @@
+## Amar Kulovac
+- Contributed to estimating feature sizes in story points  
+- Contributed to assessing and denoting risk levels for user stories  
+
+## David Zhao
+- Contributed to estimating feature sizes in story points  
+- Contributed to assessing and denoting risk levels for user stories  
+
+## Rowan Rasmusson
+- Contributed to conducting object-oriented analysis using CRC cards 
+- Contributed to estimating feature sizes in story points  
+- Contributed to assessing and denoting risk levels for user stories  
+
+## Yaaqoob Choulli
+- Contributed to conducting object-oriented analysis using CRC cards  
+- Contributed to estimating feature sizes in story points  
+- Contributed to assessing and denoting risk levels for user stories  
+
+## Danrui Tsai
+- 
+
+## Yirui Liang
+- Contributed to organizing and structuring the project Wiki pages  
+- Contributed to designing the user-perspective interface mock-ups  
+- Contributed to creating the user-perspective storyboard  
