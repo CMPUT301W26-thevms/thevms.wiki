@@ -17,7 +17,8 @@
 - Contributed to assessing and denoting risk levels for user stories  
 
 ## Danrui Tsai
-- 
+- Contributed to structuring the project Wiki pages.
+- Contributed to designing the admin-perspective storyboard.
 
 ## Yirui Liang
 - Contributed to organizing and structuring the project Wiki pages  
