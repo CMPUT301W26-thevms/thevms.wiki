@@ -6,7 +6,10 @@
 
 ## David Zhao
 - Contributed to estimating feature sizes in story points  
-- Contributed to assessing and denoting risk levels for user stories  
+- Contributed to assessing and denoting risk levels for user stories 
+- Contributed to designing organizer-perspective interface mock-ups
+- Contributed to designing organizer-perspective storyboards
+- Contributed to designing admin-perspective interfaces mock-ups 
 
 ## Rowan Rasmusson
 - Contributed to conducting object-oriented analysis using CRC cards 
