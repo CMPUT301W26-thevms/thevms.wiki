@@ -34,7 +34,7 @@
 | [**US 02.04.01**](https://github.com/CMPUT301W26-thevms/thevms/issues/41) | Organizer uploads event poster | 6 | Medium |
 | [**US 02.04.02**](https://github.com/CMPUT301W26-thevms/thevms/issues/42) | Organizer updates event poster | 4 | Medium |
 | [**US 02.05.01**](https://github.com/CMPUT301W26-thevms/thevms/issues/43) | Organizer notifies selected entrants | 6 | High |
-| [**US 02.05.02**](https://github.com/CMPUT301W26-thevms/thevms/issues/44) | Organizer selects number of attendees | 3 | High |
+| [**US 02.05.02**](https://github.com/CMPUT301W26-thevms/thevms/issues/44) | Organizer selects number of attendees | 4 | High |
 | [**US 02.05.03**](https://github.com/CMPUT301W26-thevms/thevms/issues/45) | Organizer selects replacement entrant | 3 | Medium |
 | [**US 02.06.01**](https://github.com/CMPUT301W26-thevms/thevms/issues/46) | Organizer views selected entrants | 3 | Medium |
 | [**US 02.06.02**](https://github.com/CMPUT301W26-thevms/thevms/issues/47) | Organizer views cancelled entrants | 2 | Low |
