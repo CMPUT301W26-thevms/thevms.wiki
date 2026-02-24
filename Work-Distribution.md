@@ -24,6 +24,7 @@
 ## Danrui Tsai
 - Contributed to structuring the project Wiki pages.
 - Contributed to designing the admin-perspective storyboard.
+- Contributed to designing the admin-perspective mock-ups.
 - Contributed to designing organizer-perspective interface mock-ups
 - Contributed to designing organizer-perspective storyboards
 
