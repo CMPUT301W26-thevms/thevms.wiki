@@ -10,6 +10,6 @@
 
 ## Project Part 2 Deliverables
 * [[Product Backlog]]
-* [[User Interface Mockups]]
+* [[User Interface Mockups & Storyboards]]
 * [[Object-Oriented Analysis (CRC Cards)]]
 * [[Work Distribution]]
