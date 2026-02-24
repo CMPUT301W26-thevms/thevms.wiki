@@ -1,6 +1,8 @@
 ## Amar Kulovac
 - Contributed to estimating feature sizes in story points  
-- Contributed to assessing and denoting risk levels for user stories  
+- Contributed to assessing and denoting risk levels for user stories
+- Contributed to defining the acceptance criteria for the user stories
+- Contributed to defining the half way checkpoints for the user stories
 
 ## David Zhao
 - Contributed to estimating feature sizes in story points  
