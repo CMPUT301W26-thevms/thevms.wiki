@@ -13,7 +13,7 @@ $ brew install firebase-cli
 Try running the script provided
 
 ```sh
-$ ./db_emulator
+$ ./db_emulator.sh
 ```
 
 It will prompt you to login to your google account, use whichever account you have your firebase linked to. 
