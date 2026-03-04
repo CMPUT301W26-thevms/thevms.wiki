@@ -32,3 +32,11 @@ You may also need to install a newer version of the JDK. This can be done as fol
 $ brew install openjdk
 $ sudo ln -sfn /opt/homebrew/opt/openjdk/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk.jdk
 ```
+
+Additionally, if you get an error about the JDK version, you may need to run:
+```sh
+ echo 'export PATH="/opt/homebrew/opt/openjdk/bin:$PATH"' >> /Users/<user>/.bash_profile
+source ~/.bash_profile
+```
+
+After installing openjdk.
