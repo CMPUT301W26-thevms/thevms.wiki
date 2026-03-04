@@ -29,6 +29,6 @@ It will prompt you to log in to your Google account and use whichever account is
 You may also need to install a newer version of the JDK. This can be done as follows on MacOS.
 
 ```sh
-$ brew install open-jdk
+$ brew install openjdk
 $ sudo ln -sfn /opt/homebrew/opt/openjdk/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk.jdk
 ```
