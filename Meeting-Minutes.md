@@ -10,8 +10,11 @@ These are the talking points and discussion that happen each week during our lab
 **Amar**
 
 *What I did*:
+
 *What I will do*:
+
 *Blockers*:
+
 **Danrui**
 
 **David**
