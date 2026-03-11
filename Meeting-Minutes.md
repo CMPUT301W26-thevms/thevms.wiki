@@ -47,8 +47,12 @@ These are the talking points and discussion that happen each week during our lab
 **Yaaqoob**
 
 *What I did*:
+- Worked on Admin functionality including, admin panel, admin page, managing profiles, managing organizers, managing events.
 
 *What I will do*:
+- Distribute work for part 4
+- Begin tickets for part 4
 
 *Blockers*:
+- None
 
