@@ -30,7 +30,7 @@ These are the talking points and discussion that happen each week during our lab
 
 **Rowan**
 
-*What I did*:
+*What I did*: I worked on event filtering and Entrant functionality. I also added enforcement of the rule stopping an Entrant from registering for an event outside of the registration time.
 
 *What I will do*:
 
