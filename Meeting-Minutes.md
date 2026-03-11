@@ -8,27 +8,41 @@ These are the talking points and discussion that happen each week during our lab
 - Amar and David helped Danrui merge her PR since there were many merge conflicts
 
 **Amar**
+
 *What I did*:
 *What I will do*:
 *Blockers*:
 **Danrui**
 
 **David**
+
 *What I did*:
+
 *What I will do*:
+
 *Blockers*:
 
 **Rowan**
+
 *What I did*:
+
 *What I will do*:
+
 *Blockers*:
 
 **Yirui**
+
 *What I did*:
+
 *What I will do*:
+
 *Blockers*:
 
 **Yaaqoob**
+
 *What I did*:
+
 *What I will do*:
+
 *Blockers*:
+
