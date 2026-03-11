@@ -54,5 +54,5 @@ These are the talking points and discussion that happen each week during our lab
 - Begin tickets for part 4
 
 *Blockers*:
-- None
+- None 
 
