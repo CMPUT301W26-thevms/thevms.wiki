@@ -6,6 +6,9 @@ These are the talking points and discussion that happen each week during our lab
 
 ### During meeting
 - Amar and David helped Danrui merge her PR since there were many merge conflicts
+- Had a talk with Jakaria and showed him our progress so far
+     - He said our UML diagram was good and to not worry about the CRC cards now
+
 
 **Amar**
 
