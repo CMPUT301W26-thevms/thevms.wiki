@@ -81,11 +81,11 @@ These are the talking points and discussion that happen each week during our lab
 
 **David**
 
-*What I did*:
+*What I did*: finished implementing the entrant list and added comprehensive testing for this 
 
-*What I will do*:
+*What I will do*: continue applying feedback to story boards
 
-*Blockers*:
+*Blockers*: none
 
 **Rowan**
 
