@@ -2,6 +2,57 @@
 
 These are the talking points and discussion that happen each week during our lab period. Each member will say what they worked on, what they plan to, and any blockers.
 
+## Wednesday March 4
+
+### During meeting
+- We had a long talk about who will do what for part 3 in the coming week. We distributed the tasks and made sure everyone had things to do this week.
+
+
+**Amar**
+
+*What I did*: 
+
+*What I will do*:
+
+*Blockers*:
+
+**Danrui**
+
+**David**
+
+*What I did*:
+
+*What I will do*:
+
+*Blockers*:
+
+**Rowan**
+
+*What I did*: Added the ability to filter the events by time and date.
+
+*What I will do*: I will do my issues that are assigned to me.
+
+*Blockers*: N/A
+
+**Yirui**
+
+*What I did*:
+
+*What I will do*:
+
+*Blockers*:
+
+**Yaaqoob**
+
+*What I did*:
+
+*What I will do*:
+
+*Blockers*:
+- None 
+
+
+
 ## Wednesday March 11
 
 ### During meeting
