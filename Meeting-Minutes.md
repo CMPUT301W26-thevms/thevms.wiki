@@ -10,11 +10,11 @@ These are the talking points and discussion that happen each week during our lab
 
 **Amar**
 
-*What I did*: 
+*What I did*: Created initial app UI, including the entrant and organizer views.
 
-*What I will do*:
+*What I will do*: Finish issues for project part 3.
 
-*Blockers*:
+*Blockers*: None.
 
 **Danrui**
 
@@ -63,11 +63,19 @@ These are the talking points and discussion that happen each week during our lab
 
 **Amar**
 
-*What I did*:
+*What I did*: 
+- Created the UML, 
+- finished assigned user stories, 
+    - Created event details drop down
+    - Entrant event sign-up (w/ tracking)
+    - Organizers event page
+- reviewed PRs
 
-*What I will do*:
+*What I will do*: 
+- Finalize the UML, 
+- review outstanding PRs
 
-*Blockers*:
+*Blockers*: None.
 
 **Danrui**
 
