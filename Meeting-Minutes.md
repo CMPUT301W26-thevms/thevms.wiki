@@ -20,11 +20,11 @@ These are the talking points and discussion that happen each week during our lab
 
 **David**
 
-*What I did*:
+*What I did*: worked on storyboards and helped with initial app UI
 
-*What I will do*:
+*What I will do*: Add entrant list inside organizer event view and add in feedback for storyboards
 
-*Blockers*:
+*Blockers*: none.
 
 **Rowan**
 
