@@ -34,10 +34,10 @@
 
 
 ### Admin:
-<img width="768" height="731" alt="Admin storyboard3" src="https://github.com/user-attachments/assets/0735ebb7-0bab-425a-add2-8605cf4d0dca" />
-<img width="922" height="770" alt="Admin storyboard4" src="https://github.com/user-attachments/assets/40fcc316-fe9b-4c34-a1cb-b07ac0058841" />
-<img width="486" height="481" alt="Admin storyboard2" src="https://github.com/user-attachments/assets/cfd50409-803b-48e9-b877-cc4de5f0a59a" />
-<img width="480" height="449" alt="Admin storyboard1" src="https://github.com/user-attachments/assets/3695ba5e-c541-42a2-b5fa-a6a620bfd65e" />
-
-
+<img width="863" height="582" alt="admin_storyboard1" src="https://github.com/user-attachments/assets/7afb6e67-52e2-47e0-9eba-49632e8305e2" />
+<img width="863" height="582" alt="admin_storyboard2" src="https://github.com/user-attachments/assets/f84460aa-c802-44e6-aa3d-137888241c99" />
+<img width="863" height="582" alt="admin_storyboard3" src="https://github.com/user-attachments/assets/26779a6c-815a-4481-8e31-da66e16002ea" />
+<img width="855" height="582" alt="admin_storyboard4" src="https://github.com/user-attachments/assets/0c43dcca-e259-4ebd-854e-e95000060f30" />
+<img width="842" height="304" alt="admin_storyboard5" src="https://github.com/user-attachments/assets/76de1b44-d649-4070-bb5b-bfed42576878" />
+<img width="842" height="304" alt="admin_storyboard6" src="https://github.com/user-attachments/assets/ef5645fe-fe2e-4772-9959-0c553ad632b0" />
 
