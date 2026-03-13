@@ -1,6 +1,7 @@
 # Interface Mockups
 ### User:
-![alt](https://github.com/CMPUT301W26-thevms/thevms/blob/main/doc/User_Mockup.png)
+<img width="2707" height="3040" alt="User_Mockup" src="https://github.com/user-attachments/assets/02db44d4-52b2-48ba-81a1-911a6fb53f37" />
+
 ### Organizer:
 <img width="979" height="475" alt="Organizer_mockups_new1" src="https://github.com/user-attachments/assets/60a2d545-4563-449f-9270-ce99e05bbcbf" />
 <img width="749" height="419" alt="Organizer_mockups_new2" src="https://github.com/user-attachments/assets/2e6c7393-e7df-43da-8d1c-6a50ed5bda9b" />
