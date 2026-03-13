@@ -13,3 +13,9 @@
 * [[User Interface Mockups & Storyboards]]
 * [[Object-Oriented Analysis (CRC Cards)]]
 * [[Work Distribution]]
+
+## Project Part 3 Deliverables
+* [[Product Backlog]]
+* [[User Interface Mockups & Storyboards]]
+* [[Object-Oriented Analysis (CRC Cards)]]
+* [[Meeting Minutes]]
