@@ -36,11 +36,11 @@ These are the talking points and discussion that happen each week during our lab
 
 **Yirui**
 
-*What I did*:
+*What I did*: Mapped out the project scope to identify my key deliverables and synced with the team to understand their progress and responsibilities.
 
-*What I will do*:
+*What I will do*: I will do my issues that are assigned to me.
 
-*Blockers*:
+*Blockers*: N/A
 
 **Yaaqoob**
 
@@ -97,11 +97,11 @@ These are the talking points and discussion that happen each week during our lab
 
 **Yirui**
 
-*What I did*:
+*What I did*: Worked on the leave request logic and corresponding UI components. Initiated the implementation of geolocation functionality.
 
-*What I will do*:
+*What I will do*: Revise and update the storyboards based on the latest logic. Update the project Wiki to reflect the current workflows.
 
-*Blockers*:
+*Blockers*: For the geolocation, there is some unknown issue that sometimes emulators can’t get their location even when GPS is on.
 
 **Yaaqoob**
 
