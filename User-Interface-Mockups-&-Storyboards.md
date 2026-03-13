@@ -16,7 +16,20 @@
 
 # Storyboards
 ### User:
-<img src="https://github.com/CMPUT301W26-thevms/thevms/blob/main/doc/User_Storyboard.png" width="700">
+<img width="659" height="597" alt="entrant_storyboard1" src="https://github.com/user-attachments/assets/e5ef989a-1361-446f-92ce-caa88c8d4c13" />
+
+<img width="501" height="456" alt="entrant_storyboard2" src="https://github.com/user-attachments/assets/495df9cc-2bae-44f1-a16a-6b7184a399df" />
+
+<img width="897" height="401" alt="entrant_storyboard3" src="https://github.com/user-attachments/assets/09b07c7a-f8ac-44e8-96f2-17679d39798d" />
+
+<img width="732" height="270" alt="entrant_storyboard4" src="https://github.com/user-attachments/assets/e8876513-fdd5-4951-8805-339ee839b854" />
+
+<img width="549" height="437" alt="entrant_storyboard5" src="https://github.com/user-attachments/assets/8c53e2e4-d996-4d7a-8110-b12dbbd92db4" />
+
+<img width="858" height="437" alt="entrant_storyboard6" src="https://github.com/user-attachments/assets/f6be0160-1be9-409c-9ecc-33f6636d66c7" />
+
+<img width="472" height="231" alt="entrant_storyboard7" src="https://github.com/user-attachments/assets/76fc5e4d-d78b-431c-bc32-a171c82030eb" />
+
 
 ### Organizer:
 <img width="669" height="756" alt="Organizer_storyboard_new1" src="https://github.com/user-attachments/assets/6c2912ce-a1d1-4de8-bac8-14512a829fc3" />
