@@ -17,5 +17,6 @@
 ## Project Part 3 Deliverables
 * [[Product Backlog]]
 * [[User Interface Mockups & Storyboards]]
+* [[Object-Oriented Design UML]]
 * [[Object-Oriented Analysis (CRC Cards)]]
 * [[Meeting Minutes]]
