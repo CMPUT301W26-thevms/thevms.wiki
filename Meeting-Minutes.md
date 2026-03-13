@@ -88,7 +88,7 @@ These are the talking points and discussion that happen each week during our lab
 
 *What I did*: Finished the issue that assigned to me, solved the merge conflicts.
 
-*What I will do*: Will do the rest of them. Start working on storyboards.
+*What I will do*: Will do the rest of the issues. Wrap up storyboards.
 
 *Blockers*: Had problem merging to main.
 
