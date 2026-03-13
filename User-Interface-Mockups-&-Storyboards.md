@@ -38,19 +38,13 @@
 
 
 ### Organizer:
-<img width="669" height="756" alt="Organizer_storyboard_new1" src="https://github.com/user-attachments/assets/6c2912ce-a1d1-4de8-bac8-14512a829fc3" />
-<img width="617" height="744" alt="Organizer_storyboard_new2" src="https://github.com/user-attachments/assets/148f43e5-31f0-4c04-80eb-b83793c910b8" />
-<img width="938" height="429" alt="Organizer_storyboard_new3" src="https://github.com/user-attachments/assets/c4ccf96a-3fc0-4748-a133-84fb146d6511" />
-<img width="643" height="816" alt="Organizer_storyboard_new4" src="https://github.com/user-attachments/assets/91e4e631-f646-468a-8c24-d10f2a0e58a7" />
-<img width="552" height="760" alt="Organizer_storyboard_new5" src="https://github.com/user-attachments/assets/360a90fe-21b4-4b04-9989-3bf1988f5a5e" />
-<img width="987" height="841" alt="Organizer_storyboard_new6" src="https://github.com/user-attachments/assets/af79aa74-a735-4233-bdf1-1673ec7406b9" />
-<img width="940" height="510" alt="Organizer_storyboard_new7" src="https://github.com/user-attachments/assets/80a23241-eb8d-4d65-84fa-42834aff3773" />
-<img width="988" height="324" alt="Organizer_storyboard_new8" src="https://github.com/user-attachments/assets/74de2125-cf0f-47ba-9763-c89c3b66abad" />
-<img width="439" height="767" alt="Organizer_storyboard_new9" src="https://github.com/user-attachments/assets/c92bc16a-9f5a-4f0e-9185-15bac964ab92" />
-
-
-
-
+<img width="901" height="539" alt="Organizer_story1" src="https://github.com/user-attachments/assets/adbb9065-0375-49f3-8032-bfbaf463e756" />
+<img width="926" height="786" alt="Organizer_story2" src="https://github.com/user-attachments/assets/92d23d35-ab58-45cd-b528-91deadec9c56" />
+<img width="908" height="649" alt="Organizer_story3" src="https://github.com/user-attachments/assets/30f6f0c5-05a5-4828-8c26-655feb812231" />
+<img width="214" height="800" alt="Organizer_story4" src="https://github.com/user-attachments/assets/9716ce75-237f-413c-bd9e-90f3e37bc96d" />
+<img width="241" height="795" alt="Organizer_story5" src="https://github.com/user-attachments/assets/62279a4b-f715-42fa-a37e-997f1b5fbf91" />
+<img width="229" height="787" alt="Organizer_story6" src="https://github.com/user-attachments/assets/87f5c1e7-b75b-4e0a-ad39-55c07e79588d" />
+<img width="531" height="786" alt="Organizer_story7" src="https://github.com/user-attachments/assets/0b7e0274-e8af-45ab-b4cb-2308cafc3810" />
 
 ### Admin:
 <img width="863" height="582" alt="admin_storyboard1" src="https://github.com/user-attachments/assets/7afb6e67-52e2-47e0-9eba-49632e8305e2" />
