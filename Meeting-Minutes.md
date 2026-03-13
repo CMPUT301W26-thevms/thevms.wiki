@@ -18,6 +18,13 @@ These are the talking points and discussion that happen each week during our lab
 
 **Danrui**
 
+*What I did*: Started working on the issues.
+
+*What I will do*: Will finish the rest issues.
+
+*Blockers*: None.
+
+
 **David**
 
 *What I did*: worked on storyboards and helped with initial app UI
@@ -78,6 +85,12 @@ These are the talking points and discussion that happen each week during our lab
 *Blockers*: None.
 
 **Danrui**
+
+*What I did*: Finished the issue that assigned to me, solved the merge conflicts.
+
+*What I will do*: Will do the rest of them.
+
+*Blockers*: Had problem merging to main.
 
 **David**
 
