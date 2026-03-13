@@ -1,6 +1,11 @@
 # Interface Mockups
 ### User:
-<img width="2707" height="3040" alt="User_Mockup" src="https://github.com/user-attachments/assets/02db44d4-52b2-48ba-81a1-911a6fb53f37" />
+<img width="574" height="424" alt="entrant_mockup1" src="https://github.com/user-attachments/assets/86a65f17-8fc9-4e9d-b162-e5c8aa4a9e9c" />
+<img width="574" height="424" alt="entrant_mockup2" src="https://github.com/user-attachments/assets/5e8b7b3c-9378-4c42-9794-c861a065db4b" />
+<img width="574" height="424" alt="entrant_mockup3" src="https://github.com/user-attachments/assets/90bad7b9-a1be-402c-8671-e008d6e55101" />
+<img width="574" height="424" alt="entrant_mockup4" src="https://github.com/user-attachments/assets/b3eefdd6-9c7c-48d3-9ce7-23dd2f76cd09" />
+<img width="574" height="424" alt="entrant_mockup5" src="https://github.com/user-attachments/assets/6d7db5c2-4a58-4577-915b-f96422de6e88" />
+<img width="574" height="424" alt="entrant_mockup6" src="https://github.com/user-attachments/assets/96caa192-b14a-4833-a860-8b453e752f74" />
 
 ### Organizer:
 <img width="979" height="475" alt="Organizer_mockups_new1" src="https://github.com/user-attachments/assets/60a2d545-4563-449f-9270-ce99e05bbcbf" />
