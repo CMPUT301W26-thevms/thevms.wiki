@@ -129,3 +129,26 @@ These are the talking points and discussion that happen each week during our lab
 *Blockers*:
 - None 
 
+
+
+
+## Wednesday March 18
+
+### During meeting
+- Did our halfway checkpoint demo with Jakaria
+- Distributed final checkpoint issues among everyone
+- Clarified acceptance criteria on a few stories
+
+
+**Amar**
+
+*What I did*: 
+- Added new user stories into the backlog
+- Created comment section under event cards
+
+*What I will do*:
+- Handle images and QR codes
+
+*Blockers*:
+- None yet
+
