@@ -152,3 +152,20 @@ These are the talking points and discussion that happen each week during our lab
 *Blockers*:
 - None yet
 
+**Yaaqoob**
+
+*What I did*: 
+- Helped the team with assigning issues.
+- Started Admin comment section functionality
+- Worked on updating the mockups
+
+*What I will do*:
+- Finish Admin and Organizer ability to delete comments and write comments.
+- Created the Notification class and framework including ability to send and receive notifications. Different notification types.
+- Created the Inbox UI for sending, receiving, deleting, and responding to notifications.
+- Fix the event history bug where admins and organizers are seeing the wrong view
+- Added the Admin logs.
+
+*Blockers*:
+- None yet
+
