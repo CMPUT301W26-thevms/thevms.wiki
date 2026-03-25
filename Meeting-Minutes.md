@@ -169,6 +169,16 @@ These are the talking points and discussion that happen each week during our lab
 *Blockers*:
 - None yet
 
+**Rowan**
+
+*What I did*:
+
+- Generate JavaDocs
+- Work on closing issues
+
+*What I will do*:
+
+- work on private events and capacity filtering
 
 ## Wednesday March 25
 
@@ -186,5 +196,15 @@ These are the talking points and discussion that happen each week during our lab
 *What I will do*:
 - Finish QR codes and test it somehow?
 
-*Blockers*: I dont know how to test QR codes.
+**Rowan**
+
+*What I did*:
+
+- worked on private events and capacity filtering
+
+*What I will do*:
+
+- set registration period for entrants to 
+
+*Blockers*: N/A
 
