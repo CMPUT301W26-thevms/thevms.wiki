@@ -214,6 +214,7 @@ These are the talking points and discussion that happen each week during our lab
 *What I will do*:
 
 - set registration period for entrants to 
+- write DB handler unit tests
 
 *Blockers*: N/A
 
