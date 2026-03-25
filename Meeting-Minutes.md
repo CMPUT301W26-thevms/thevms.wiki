@@ -180,10 +180,19 @@ These are the talking points and discussion that happen each week during our lab
 
 - work on private events and capacity filtering
 
+**David**
+
+*What I did*: Assigned workload to everyone 
+
+*What I will do*: attempt to start sending notifications to specific entrant types
+
+*Blockers*: Midterm next week Monday
+
 ## Wednesday March 25
 
 ### During meeting
-- 
+- Showed UI testing
+- Reviewed Backlog
 
 
 **Amar**
@@ -208,3 +217,10 @@ These are the talking points and discussion that happen each week during our lab
 
 *Blockers*: N/A
 
+**David**
+
+*What I did*: Unable to start work on notifications
+
+*What I will do*: Finish notification functionality to sent to specific users
+
+*Blockers*: Small project in other classes
