@@ -169,3 +169,22 @@ These are the talking points and discussion that happen each week during our lab
 *Blockers*:
 - None yet
 
+
+## Wednesday March 25
+
+### During meeting
+- 
+
+
+**Amar**
+
+*What I did*:
+- Created entrant waitlist limit
+- Added photos to events
+- Maybe(?) got QR codes working
+
+*What I will do*:
+- Finish QR codes and test it somehow?
+
+*Blockers*: I dont know how to test QR codes.
+
