@@ -225,3 +225,15 @@ These are the talking points and discussion that happen each week during our lab
 *What I will do*: Finish notification functionality to sent to specific users
 
 *Blockers*: Small project in other classes
+
+**Yaaqoob**
+
+*What I did*:
+- Finish Admin and Organizer ability to delete comments and write comments.
+- Created the Notification class and framework including ability to send and receive notifications. Different notification types.
+- Created the Inbox UI for sending, receiving, deleting, and responding to notifications.
+- Fix the event history bug where admins and organizers are seeing the wrong view
+- Added the Admin logs.
+
+*What I will do*:
+- Help any team members that need it?
