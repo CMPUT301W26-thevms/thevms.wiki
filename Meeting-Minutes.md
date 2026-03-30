@@ -188,6 +188,14 @@ These are the talking points and discussion that happen each week during our lab
 
 *Blockers*: Midterm next week Monday
 
+**Danrui**
+
+*What I did*: Finished all the halfway checkpoints issues.
+
+*What I will do*: Will start working on the final checkpoints issues that assigned to me.
+
+*Blockers*: None.
+
 ## Wednesday March 25
 
 ### During meeting
@@ -237,3 +245,11 @@ These are the talking points and discussion that happen each week during our lab
 
 *What I will do*:
 - Help any team members that need it?
+
+**Danrui**
+
+*What I did*: Finished the issue about entrant feature: getting the second chance from system automatically.
+
+*What I will do*: Start working on the functionality of selecting winners and the rest of my assigned issues.
+
+*Blockers*: Waiting list doesn't show up, will fix it later.
