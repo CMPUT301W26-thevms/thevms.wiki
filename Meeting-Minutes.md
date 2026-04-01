@@ -253,3 +253,23 @@ These are the talking points and discussion that happen each week during our lab
 *What I will do*: Start working on the functionality of selecting winners and the rest of my assigned issues.
 
 *Blockers*: Waiting list doesn't show up, will fix it later.
+
+
+## Wednesday April 1
+
+### During meeting
+- ...
+
+
+**Amar**
+
+*What I did*:
+- Blocked by qr code
+
+*What I will do*:
+- Trying an in app qr code scanner (work around)
+- Update uml and figma
+
+*Blockers*:
+- Scanning QR codes in an emulator...
+
