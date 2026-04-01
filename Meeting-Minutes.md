@@ -273,3 +273,15 @@ These are the talking points and discussion that happen each week during our lab
 *Blockers*:
 - Scanning QR codes in an emulator...
 
+**Rowan**
+
+*What I did*:
+- Wrote unit tests for DB handler
+
+*What I will do*:
+- Presentation Prep
+- PR review
+
+*Blockers*:
+- N/A
+
