@@ -255,11 +255,11 @@ These are the talking points and discussion that happen each week during our lab
 *Blockers*: Waiting list doesn't show up, will fix it later.
 
 
+
 ## Wednesday April 1
 
-### During meeting
-- ...
-
+### During Meeting
+- Talked about meetings and newly added features
 
 **Amar**
 
@@ -285,3 +285,14 @@ These are the talking points and discussion that happen each week during our lab
 *Blockers*:
 - N/A
 
+**David**
+
+*What I did* 
+- finished making the new notifications for selected, canceled, and waitlist entrants
+
+*What I will do*
+- Presentation Prep
+- update some user storys
+
+*Blockers*
+- N/A
