@@ -296,3 +296,16 @@ These are the talking points and discussion that happen each week during our lab
 
 *Blockers*
 - N/A
+
+**Yaaqoob Choulli**
+
+*What I did* 
+- helped the group with code reviews
+- updated figma
+
+*What I will do*
+- Presentation Prep
+- update some user storys
+
+*Blockers*
+- N/A
