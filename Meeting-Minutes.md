@@ -309,3 +309,17 @@ These are the talking points and discussion that happen each week during our lab
 
 *Blockers*
 - N/A
+
+**Danrui**
+
+*What I did* 
+- Helped the group with code reviews
+- Finished all the issues assigned to me
+- Tested my features and fixed some bugs
+
+*What I will do*
+- Prepare for demo
+- Update user stories on figma
+
+*Blockers*
+- N/A
