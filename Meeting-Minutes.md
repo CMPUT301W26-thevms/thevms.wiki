@@ -313,7 +313,7 @@ These are the talking points and discussion that happen each week during our lab
 **Danrui**
 
 *What I did* 
-- Helped the group with code reviews
+- Helped the group with PR reviews
 - Finished all the issues assigned to me
 - Tested my features and fixed some bugs
 
