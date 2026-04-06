@@ -196,6 +196,14 @@ These are the talking points and discussion that happen each week during our lab
 
 *Blockers*: None.
 
+**Yirui**
+
+*What I did*: Mapped out the project scope to identify my key deliverables and synced with the team to understand their progress and responsibilities.
+
+*What I will do*: Start doing the final checkpoints and wow factor
+
+*Blockers*: N/A
+
 ## Wednesday March 25
 
 ### During meeting
@@ -254,7 +262,13 @@ These are the talking points and discussion that happen each week during our lab
 
 *Blockers*: Waiting list doesn't show up, will fix it later.
 
+**Yirui**
 
+*What I did*: Almost done with the map feature 
+
+*What I will do*: Finish up the map feature and start doing the wow factor
+
+*Blockers*: N/A
 
 ## Wednesday April 1
 
@@ -323,3 +337,11 @@ These are the talking points and discussion that happen each week during our lab
 
 *Blockers*
 - N/A
+
+**Yirui**
+
+*What I did*: Finished map feature and almost done with wow factor
+
+*What I will do*: Finish up wow factor and prepare for demo
+
+*Blockers*: N/A
